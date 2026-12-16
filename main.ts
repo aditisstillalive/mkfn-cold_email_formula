@@ -4,26 +4,27 @@ import { join } from "node:path";
 
 const formula: string[] = [
   "THE TRIGGER-PROOF-YES FORMULA",
-  "Fill the [brackets] in the subject, opener and sign-off. Everything else sends as written.",
+  "Fill every [bracket]; everything else sends as written.",
   "",
   "SUBJECT (pick one, under 40 characters):",
   "1. [Company] + [your product]",
-  "2. Question on [Company]'s [recent event]",
+  "2. [Pain or goal] at [Company]",
   "3. How [peer company] [result]",
   "",
   "EMAIL (under 70 words):",
-  "Hi [First name], I saw [Company] [recent event]. [Peer company] used [your product] to [result with a number] in [time frame].",
+  "Hi [First name],",
+  "I saw [Company] [recent event]. [Peer company] used [your product] to [result with a number] in [time frame].",
   "",
-  "Reply \"yes\" and I'll send two times for a 15-minute call next week.",
+  "Reply \"yes\" and I'll send two times for a 15-minute call.",
   "",
   "[Your name]",
   "",
   "FOLLOW-UP (day 3, same thread, send as is):",
-  "Checking this reached you. If it could help, reply \"yes\" and I'll send two times for a 15-minute call.",
+  "Is this a priority this quarter? If so, reply \"yes\" and I'll send two times for a 15-minute call.",
   "",
   "EXAMPLE: Subject \"Northwind + Shiftly\". Hi Dana, I saw Northwind opened a second warehouse. Brightline used Shiftly to cut overtime 22% in 60 days.",
   "",
-  "SEND: Tuesday to Thursday, 8-10am their time. One ask per email. Stop after the follow-up.",
+  "SEND: Plain text, no links. 8-10am their time, Tue-Thu. Stop after the follow-up.",
 ];
 
 const text = formula.join("\n") + "\n";
